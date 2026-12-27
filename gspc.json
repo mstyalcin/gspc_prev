@@ -2,7 +2,7 @@
   "question": [
     {
       "id": 1,
-      "question": "Galatasaray'ın en başarılı başkanı kim Galatasaray'ın en başarılı başkanı kim?",
+      "question": "Galatasaray'ın en başarılı başkanı kim?",
       "question_hint": "#adsoyad birleşik olarak deneyiniz",
       "question_order": 1,
       "question_answer": [
@@ -10,42 +10,49 @@
           "id": 1,
           "question_id": 1,
           "answer": "faruksuren",
+          "answer_lbl": "Faruk Suren",
           "answer_value": 60
         },
         {
           "id": 2,
           "question_id": 1,
           "answer": "unalaysal",
+          "answer_lbl": "Unal Aysal",
           "answer_value": 23
         },
         {
           "id": 3,
           "question_id": 1,
           "answer": "alisamiyen",
+          "answer_lbl": "Ali Samiyen",
           "answer_value": 5
         },
         {
           "id": 4,
           "question_id": 1,
           "answer": "alitanriyar",
+          "answer_lbl": "Ali Tanriyar",
           "answer_value": 4
         },
         {
           "id": 5,
           "question_id": 1,
           "answer": "adnanpolat",
+          "answer_lbl": "Adnan Polat",
           "answer_value": 3
         },
         {
           "id": 6,
           "question_id": 1,
           "answer": "mehmetcansun",
+          "answer_lbl": "Mehmet Cansun",
           "answer_value": 3
         },
         {
           "id": 7,
           "question_id": 1,
           "answer": "ozhancanaydin",
+          "answer_lbl": "Ozhan Canaydin",
           "answer_value": 2
         }
       ]
@@ -60,30 +67,35 @@
           "id": 8,
           "question_id": 2,
           "answer": "adnanpolat",
+          "answer_lbl": "Adnan Polat",
           "answer_value": 59
         },
         {
           "id": 9,
           "question_id": 2,
           "answer": "duygunyarsuvat",
+          "answer_lbl": "Duygun Yarsuvat",
           "answer_value": 19
         },
         {
           "id": 10,
           "question_id": 2,
           "answer": "ozhancanaydin",
+          "answer_lbl": "Ozhan Canaydin",
           "answer_value": 11
         },
         {
           "id": 11,
           "question_id": 2,
           "answer": "unalaysal",
+          "answer_lbl": "Unal Aysal",
           "answer_value": 6
         },
         {
           "id": 12,
           "question_id": 2,
           "answer": "mehmetcansun",
+          "answer_lbl": "Mehmet Cansun",
           "answer_value": 5
         }
       ]
@@ -98,24 +110,28 @@
           "id": 13,
           "question_id": 3,
           "answer": "fatihterim",
+          "answer_lbl": "Fatih Terim",
           "answer_value": 80
         },
         {
           "id": 14,
           "question_id": 3,
           "answer": "lucescu",
+          "answer_lbl": "Mircea Lucescu",
           "answer_value": 9
         },
         {
           "id": 15,
           "question_id": 3,
           "answer": "derwall",
+           "answer_lbl": "Jupp Derwall",
           "answer_value": 7
         },
         {
           "id": 16,
           "question_id": 3,
           "answer": "gerets",
+           "answer_lbl": "Eric Gerets",
           "answer_value": 4
         }
       ]
